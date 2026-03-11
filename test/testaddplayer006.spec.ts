@@ -8,7 +8,6 @@
 
 import { test, expect } from '@playwright/test';
 
-test.describe('Add Player Tests', () => {
   test('testAddPlayer006', async ({ page }) => {
     // Navigate to the application
     await page.goto('https://admin.fushosoft.com.mx');
@@ -184,4 +183,4 @@ test.describe('Add Player Tests', () => {
     // Step 13: Fill middle name input
     await page.locator('input[id="ion-input-2"][type="text"]').first().fill('Cruz');
   });
-});
+
